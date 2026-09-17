@@ -16,8 +16,10 @@ SFC No. 03809040
 | 2026-04-12 | 25m Sport Pistol | 384 / 600 | Published | [Report](matches/2026-04-12-adrra-red-doolittle-sport-pistol.md) |
 | 2026-06-21 | 25m Standard Pistol | 378 / 600 | Published | [Report](matches/2026-06-21-summer-in-the-prior-standard-pistol.md) |
 | 2026-06-21 | 25m Sport Pistol | 437 / 600 | Published | [Report](matches/2026-06-21-summer-in-the-prior-sport-pistol.md) |
-| 2026-07-26 | 25m Standard Pistol | 332 / 600 | Verified | [Report](matches/2026-07-26-summer-in-the-prior-standard-pistol.md) |
-| 2026-07-26 | 25m Sport Pistol | 366 / 600 | Verified | [Report](matches/2026-07-26-summer-in-the-prior-sport-pistol.md) |
+| 2026-07-26 | 25m Standard Pistol | 332 / 600 | Published | [Report](matches/2026-07-26-summer-in-the-prior-standard-pistol.md) |
+| 2026-07-26 | 25m Sport Pistol | 366 / 600 | Published | [Report](matches/2026-07-26-summer-in-the-prior-sport-pistol.md) |
+| 2026-08-23 | 25m Standard Pistol | 370 / 600 | Published | [Report](matches/2026-08-23-summer-in-the-prior-standard-pistol.md) |
+| 2026-08-23 | 25m Sport Pistol | 346 / 600 | Published | [Report](matches/2026-08-23-summer-in-the-prior-sport-pistol.md) |
 
 ## About This Repository
 
@@ -61,11 +63,9 @@ issf-match-history/
 
 | Status | Meaning |
 |---|---|
-| **Pending** | Result entered but not yet checked |
 | **Unofficial** | Recorded but not yet verified |
 | **Verified** | Confirmed against score sheet or evidence |
 | **Published** | Appears on official result page |
-| **Corrected** | Updated after a correction |
 
 ## Privacy
 
