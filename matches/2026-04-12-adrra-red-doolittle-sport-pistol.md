@@ -42,8 +42,8 @@
 | Evidence Type | Link | Notes |
 |---|---|---|
 | SFC Score Tracker | [View on Score Tracker](https://scoretracker.sfc-ftc.ca/match/1292) | Official SFC result - Quick verification |
-| Competition Results | [Competition Results.png](https://github.com/DannyLuu/issf-match-history/blob/main/Evidence/2026-04-12%20ADRRA%20Red%20Doolittle%20Match%20-%20Sport%20Pistol/Competition%20Results.png) | Score Tracker screenshot, if uploaded |
-| Target Score | [Target Score.jpg](https://github.com/DannyLuu/issf-match-history/blob/main/Evidence/2026-04-12%20ADRRA%20Red%20Doolittle%20Match%20-%20Sport%20Pistol/Target%20Score.jpg) | Signed score sheet, if uploaded |
+| Competition Results | [Competition Results - Sport Pistol.png](../Evidence/2026-04-12%20ADRRA%20Red%20Doolittle%20Match/Competition%20Results%20-%20Sport%20Pistol.png) | Published results screenshot |
+| Score Sheet | [Match Sheet - Sport Pistol.jpg](../Evidence/2026-04-12%20ADRRA%20Red%20Doolittle%20Match/Match%20Sheet%20-%20Sport%20Pistol.jpg) | Match sheet image |
 
 ## Verification Notes
 

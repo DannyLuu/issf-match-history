@@ -32,7 +32,7 @@
 
 | Evidence Type | Link | Notes |
 |---|---|---|
-| Score Sheet | [score-sheet.jpg](../Evidence/2026-08-23%20ADRRA%20Sport%20Pistol/score-sheet.jpg) | Match score sheet photographed after the match |
+| Score Sheet | [Match Sheet - Sport Pistol.jpg](../Evidence/2026-08-23%20ADRRA%20Summer%20In%20The%20Prior%20Match/Match%20Sheet%20-%20Sport%20Pistol.jpg) | Match sheet image |
 
 ## Verification Notes
 

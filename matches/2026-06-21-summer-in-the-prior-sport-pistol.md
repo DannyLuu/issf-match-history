@@ -20,7 +20,8 @@
 | Evidence Type | Link | Notes |
 |---|---|---|
 | SFC Score Tracker | [View on Score Tracker](https://scoretracker.sfc-ftc.ca/match/1426) | Official SFC result - Quick verification |
-| Score Sheet | [score-sheet.jpg](https://github.com/DannyLuu/issf-match-history/blob/main/Evidence/2026-06-21%20ADRRA%20Sport%20Pistol/score-sheet.jpg) | Evidence path from previous match index |
+| Score Sheet | N/A | No score-sheet image in the repository |
+| Competition Results | [Competition Results - Sport Pistol.png](../Evidence/2026-06-21%20ADRRA%20Summer%20In%20The%20Prior%20Match/Competition%20Results%20-%20Sport%20Pistol.png) | Published results screenshot |
 
 ## Verification Notes
 

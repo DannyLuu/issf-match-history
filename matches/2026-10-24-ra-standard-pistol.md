@@ -31,6 +31,7 @@
 
 | Evidence Type | Link | Notes |
 |---|---|---|
+| Score Sheet | N/A | Original photograph is retained separately and is not available in this repository |
 | Score Sheet Transcription | [score-sheet-transcription.md](../Evidence/2026-10-24%20RA%20Standard%20Pistol/score-sheet-transcription.md) | Transcription of signed organizer results; original photograph retained separately |
 
 ## Verification Notes
