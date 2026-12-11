@@ -1,10 +1,8 @@
 # ISSF Match History
 
-Private match history of Danny Luu for ISSF-style pistol events.
+Public match history of Danny Luu for ISSF-style pistol events.
 
 This repository provides a clean record of competition participation, scores, and supporting evidence for review.
-
-SFC No. 03809040
 
 ## Current Results
 
@@ -56,7 +54,7 @@ issf-match-history/
 
 ## Adding New Matches
 
-1. Add evidence files under `Evidence/YYYY-MM-DD Match Name - Event/`
+1. Add privacy-reviewed evidence files under `Evidence/YYYY-MM-DD Match Name - Event/`
 2. Update [`matches.csv`](matches.csv)
 3. Create a detailed report in `matches/` using the template
 
@@ -70,4 +68,6 @@ issf-match-history/
 
 ## Privacy
 
-This repository is private. Contents are for review only and should not be copied, redistributed, or modified without permission.
+This repository is public. Competition records and publicly available results may be included. Before publishing supporting evidence, remove unnecessary membership identifiers, handwritten signatures, private contact information, licence and registration identifiers, and unrelated personal information. Prefer links to official published results over duplicating third-party identifiers.
+
+Keep unmodified originals in a separate private archive. Clearly label redacted copies and transcriptions; do not describe them as originals. Existing historical evidence requires a separate privacy review. Removing a file from the current tree does not remove its earlier versions from Git history.
