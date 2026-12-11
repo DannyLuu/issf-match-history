@@ -8,7 +8,7 @@
 | Match Name | 2026 October 24 RA Standard Pistol Match (descriptive name) |
 | Club / Host | RA Gun Club |
 | Location | Ottawa ON (RA Centre) |
-| Sanctioning Body | Not documented |
+| Sanctioning Body | Cornwall Handgun Club (CHC) — athlete-reported |
 | Event | 25m Standard Pistol |
 | Match Type | Not documented |
 | Result Status | Verified |
@@ -31,6 +31,7 @@
 
 | Evidence Type | Link | Notes |
 |---|---|---|
+| Score Sheet | N/A | Original photograph is retained separately and is not available in this repository |
 | Score Sheet Transcription | [score-sheet-transcription.md](../Evidence/2026-10-24%20RA%20Standard%20Pistol/score-sheet-transcription.md) | Transcription of signed organizer results; original photograph retained separately |
 
 ## Verification Notes
@@ -39,6 +40,7 @@
 - The handwritten date correction establishes October 24, 2026.
 - Stage totals sum to 395, matching the recorded total.
 - Official Score Tracker publication could not be confirmed; no direct result URL is recorded.
+- The athlete identified Cornwall Handgun Club (CHC) as the governing body on 2026-12-11. This attribution has not been independently confirmed by organizer documentation; the RA Gun Club host and venue are unchanged.
 - The competition name is descriptive; an official published match name was unavailable.
 - The public repository does not include the unredacted photograph, which contains third-party personal information.
 
@@ -47,3 +49,4 @@
 | Date | Change |
 |---|---|
 | 2026-12-11 | Initial verified entry from photographed organizer results |
+| 2026-12-11 | Added athlete-reported CHC governing body; independent confirmation pending |

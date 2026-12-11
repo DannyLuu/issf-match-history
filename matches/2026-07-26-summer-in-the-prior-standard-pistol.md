@@ -32,7 +32,7 @@
 
 | Evidence Type | Link | Notes |
 |---|---|---|
-| Score Sheet | [score-sheet.jpg](../Evidence/2026-07-26%20ADRRA%20Standard%20Pistol/score-sheet.jpg) | Signed match score sheet photographed after the match |
+| Score Sheet | [Match Sheet - Standard Pistol.jpg](../Evidence/2026-07-26%20ADRRA%20Summer%20In%20The%20Prior%20Match/Match%20Sheet%20-%20Standard%20Pistol.jpg) | Match sheet image |
 
 ## Verification Notes
 

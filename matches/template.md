@@ -53,10 +53,10 @@ Use this section when you want to record each string or series.
 
 | Evidence Type | Link | Notes |
 |---|---|---|
-| Score Sheet | [score-sheet.jpg](../images/YYYY-MM-DD-match-name-event/score-sheet.jpg) |  |
-| Target Photo 1 | [target-photo-01.jpg](../images/YYYY-MM-DD-match-name-event/target-photo-01.jpg) |  |
-| Target Photo 2 | [target-photo-02.jpg](../images/YYYY-MM-DD-match-name-event/target-photo-02.jpg) |  |
-| Published Results | [published-results.pdf](../images/YYYY-MM-DD-match-name-event/published-results.pdf) |  |
+| Score Sheet | N/A | Replace only with an existing, verified evidence link |
+| Target Photo 1 | N/A | Replace only with an existing, verified evidence link |
+| Target Photo 2 | N/A | Replace only with an existing, verified evidence link |
+| Published Results | N/A | Replace only with an existing, verified evidence link |
 
 ## Verification Notes
 

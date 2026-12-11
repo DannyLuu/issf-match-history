@@ -32,8 +32,8 @@
 | Evidence Type | Link | Notes |
 |---|---|---|
 | SFC Score Tracker | [View on Score Tracker](https://scoretracker.sfc-ftc.ca/match/1280) | Official SFC result - Quick verification |
-| Competition Results | [Competition Results.png](https://github.com/DannyLuu/issf-match-history/blob/main/Evidence/2026-03-22%20Red%20Doolittle%20Pistol%20Match%20-%20Standard%20Pistol/Competition%20Results.png) | TargetScores result page screenshot |
-| Target Score | [Target Score.jpg](https://github.com/DannyLuu/issf-match-history/blob/main/Evidence/2026-03-22%20Red%20Doolittle%20Pistol%20Match%20-%20Standard%20Pistol/Target%20Score.jpg) | Signed target score sheet |
+| Competition Results | [Competition Results - Standard Pistol.png](../Evidence/2026-03-22%20ADDRA%20Red%20Doolittle%20Memorial%20Pistol%20Match/Competition%20Results%20-%20Standard%20Pistol.png) | Published results screenshot |
+| Score Sheet | [Match Sheet - Standard Pistol.jpg](../Evidence/2026-03-22%20ADDRA%20Red%20Doolittle%20Memorial%20Pistol%20Match/Match%20Sheet%20-%20Standard%20Pistol.jpg) | Match sheet image |
 
 ## Verification Notes
 
