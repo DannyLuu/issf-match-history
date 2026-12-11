@@ -16,7 +16,7 @@ Read this file and relevant repository documentation before making changes. Retr
 - `README.md`: human-readable summary derived from the index.
 - `matches/template.md`: starting point for individual reports; validate against actual source documents and do not propagate known template defects.
 - `matches/`: one detailed Markdown report per competition event entry.
-- `Evidence/`: original supporting documents and images, grouped by competition.
+- `Evidence/`: privacy-reviewed supporting documents and images, grouped by competition. Keep unmodified confidential originals outside the public repository.
 
 GitHub is the authoritative source for what has been recorded; official federation or organizer documents are authoritative for verifying the recorded facts. Do not assume an existing entry is correct merely because it is committed.
 
@@ -73,6 +73,8 @@ For discrepancies, record the conflicting values, sources and verification date.
 - Link to the source document and official result when available. Do not create placeholder links to nonexistent files.
 - Before uploading evidence, confirm that the file is available, relevant and approved for repository storage. If an attachment cannot be transferred using available tools, report the blocker and do not claim it was uploaded.
 - Check actual repository visibility rather than relying on README text. Minimize personal identifiers, membership numbers, third-party names and other sensitive information in new files, logs and pull requests. Do not publish sensitive evidence without authorization. If redaction is necessary, keep the original in an appropriate private location and label any redacted copy accurately.
+- Treat this repository as public. Retain the owner's name and relevant historical competition facts; prefer links to publicly published results. Redact membership and club identifiers, handwritten signatures, private contact information, licence and registration identifiers, and unnecessary third-party information before uploading evidence. Use opaque irreversible redactions and check exported files and metadata. Label redacted images (for example, `score-sheet-redacted.webp`) and transcriptions accurately. Preserve the original privately and do not alter scores or dates.
+- Removing content from the current Git tree does not remove earlier versions. Flag existing exposures for a separately authorized review.
 - Never change repository visibility or rewrite Git history without explicit authorization. Flag existing privacy discrepancies without repeating sensitive identifiers in public PRs.
 
 ## 6. New competition workflow
