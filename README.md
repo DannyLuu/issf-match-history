@@ -10,6 +10,7 @@ SFC No. 03809040
 
 | Date | Event | Score | Status | Details |
 |---|---|---:|---|---|
+| 2026-10-24 | 25m Standard Pistol | 395 / 600 | Verified | [Report](matches/2026-10-24-ra-standard-pistol.md) |
 | 2026-08-23 | 25m Standard Pistol | 370 / 600 | Published | [Report](matches/2026-08-23-summer-in-the-prior-standard-pistol.md) |
 | 2026-08-23 | 25m Sport Pistol | 346 / 600 | Published | [Report](matches/2026-08-23-summer-in-the-prior-sport-pistol.md) |
 | 2026-07-26 | 25m Standard Pistol | 332 / 600 | Published | [Report](matches/2026-07-26-summer-in-the-prior-standard-pistol.md) |
