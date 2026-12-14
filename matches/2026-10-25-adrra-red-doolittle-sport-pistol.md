@@ -25,7 +25,7 @@ The six written row totals in sheet order are 85 + 69 + 78 + 59 + 52 + 67 = **41
 ## Evidence Links
 
 - [Score sheet transcription](../Evidence/2026-10-25%20ADRRA%20Red%20Doolittle%20Memorial%20Pistol%20Matches/sport-pistol-score-sheet-transcription.md)
-- Public score sheet photograph — N/A
+- [Score sheet photograph (redacted)](../Evidence/2026-10-25%20ADRRA%20Red%20Doolittle%20Memorial%20Pistol%20Matches/sport-pistol-score-sheet-redacted.webp)
 - Matched published result — N/A
 
 ## Verification Notes
@@ -40,3 +40,4 @@ The six written row totals in sheet order are 85 + 69 + 78 + 59 + 52 + 67 = **41
 | Date | Change |
 |---|---|
 | 2026-12-14 | Recorded the signed sheet’s final total and checked the six subtotals. |
+| 2026-12-14 | Added an upright public copy with signatures, marginal initials, prize selections, payment details and embedded metadata removed. |
