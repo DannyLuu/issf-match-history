@@ -8,7 +8,7 @@ This repository provides a clean record of competition participation, scores, an
 
 | Date | Event | Score | Status | Details |
 |---|---|---:|---|---|
-| 2026-12-13 | 25m Standard Pistol | 445 / 600 | Verified | [Report](matches/2026-12-13-adrra-red-doolittle-standard-pistol.md) |
+| 2026-12-13 | 25m Standard Pistol | 444 / 600 | Verified | [Report](matches/2026-12-13-adrra-red-doolittle-standard-pistol.md) |
 | 2026-12-13 | 25m Sport Pistol | 504 / 600 | Verified | [Report](matches/2026-12-13-adrra-red-doolittle-sport-pistol.md) |
 | 2026-10-25 | 25m Standard Pistol | 371 / 600 | Verified | [Report](matches/2026-10-25-adrra-red-doolittle-standard-pistol.md) |
 | 2026-10-25 | 25m Sport Pistol | 410 / 600 | Verified | [Report](matches/2026-10-25-adrra-red-doolittle-sport-pistol.md) |
